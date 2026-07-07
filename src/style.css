@@ -1,0 +1,214 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+     background: #f4f4f4;
+     font-family: Arial, sans-serif;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     height: 100vh;
+     flex-grow: 1;
+ }
+
+ .login-box {
+     width: 450px;
+     height: 500px;
+     padding: 30px;
+     background: #eee;
+     border-radius: 10px;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+
+ }
+
+ .login-box h2 {
+     text-align: center;
+     margin-bottom: 20px;
+ }
+
+ .input-box {
+     margin-bottom: 15px;
+ }
+
+ .input-box label {
+     display: block;
+     margin-bottom: 5px;
+ }
+
+ .input-box input {
+     width: 100%;
+     padding: 10px;
+     border: 1px solid #ccc;
+     border-radius: 5px;
+     font-size: 16px;
+ }
+
+ button {
+     width: 100%;
+     padding: 10px;
+     border: none;
+     background: #e50914;
+     color: white;
+     font-size: 16px;
+     border-radius: 5px;
+     cursor: pointer;
+ }
+
+ button:hover {
+     background: #391904;
+ }
+
+ /* Remember Section */
+ .remember {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-top: 20px;
+     font-size: 12px;
+ }
+
+ .check {
+     display: flex;
+     align-items: center;
+     gap: 5px;
+ }
+
+ .remember p:hover {
+     cursor: pointer;
+     text-decoration: underline;
+
+ }
+
+ /* foot Section */
+
+ .foot {
+     padding-top: 40px;
+ }
+
+ .foot p {
+     padding-top: 10px;
+ }
+
+
+ /* NETFLIX HOME PAGE */
+
+ .navbar {
+     display: flex;
+     justify-content: space-between;
+     background-color: red;
+     color: orange;
+ }
+
+ .navbar {
+     display: flex;
+ }
+
+ /* Success Page Design */
+ .success-container {
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: #f4f7fc;
+     font-family: Arial, sans-serif;
+ }
+
+ .success-box {
+     width: 350px;
+     padding: 30px;
+     background: white;
+     border-radius: 15px;
+     text-align: center;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+ }
+
+ .tick {
+     width: 80px;
+     height: 80px;
+     margin: auto;
+     border-radius: 50%;
+     background: #28a745;
+     color: white;
+     font-size: 50px;
+     line-height: 80px;
+ }
+
+ .success-box h1 {
+     margin-top: 20px;
+     color: #28a745;
+ }
+
+ .success-box p {
+     margin-top: 10px;
+     color: #666;
+ }
+
+ .success-box button {
+     margin-top: 20px;
+     padding: 10px 25px;
+     border: none;
+     border-radius: 5px;
+     background: #28a745;
+     color: white;
+     cursor: pointer;
+     font-size: 16px;
+ }
+
+ /* Failed Page */
+
+ .failed-container{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f4f7fc;
+    font-family:Arial, sans-serif;
+}
+
+.failed-box{
+    width:350px;
+    padding:30px;
+    background:white;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.cross{
+    width:80px;
+    height:80px;
+    margin:auto;
+    border-radius:50%;
+    background:#dc3545;
+    color:white;
+    font-size:50px;
+    line-height:80px;
+}
+
+.failed-box h1{
+    margin-top:20px;
+    color:#dc3545;
+}
+
+.failed-box p{
+    margin-top:10px;
+    color:#666;
+}
+
+.failed-box button{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    border-radius:5px;
+    background:#dc3545;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
